@@ -26,7 +26,6 @@ Aplikasi dibangun menggunakan Laravel dengan arsitektur Model-View-Controller (M
 
 ## 2. Anggota Kelompok dan Pembagian Tugas
 
-Pembagian tanggung jawab mengikuti ketentuan modul UAS bagian 4.2 untuk kelompok dengan empat anggota.
 
 | Anggota | Nama | NIM | Tanggung jawab utama | Modul |
 | --- | --- | --- | --- | --- |
