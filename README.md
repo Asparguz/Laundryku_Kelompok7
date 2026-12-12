@@ -385,8 +385,8 @@ Jangan upload `.env`, `.env.testing`, password PostgreSQL, APP_KEY, atau bukti p
 
 | Dokumen | Akses |
 | --- | --- |
-| ERD LaundryKu | [Lihat ERD di Google Drive](https://drive.google.com/drive/folders/13JXgvDwf1wzLzdN4ZYgDO1_jJ00pu_Ip) |
-| Laporan UAS LaundryKu Kelompok 7 | [Buka / unduh laporan PDF di Google Drive](https://drive.google.com/drive/folders/13JXgvDwf1wzLzdN4ZYgDO1_jJ00pu_Ip) |
+| ERD LaundryKu | [ERD](https://drive.google.com/drive/folders/13JXgvDwf1wzLzdN4ZYgDO1_jJ00pu_Ip) |
+| Laporan UAS LaundryKu Kelompok 7 | [Laporan Project UAS](https://drive.google.com/drive/folders/13JXgvDwf1wzLzdN4ZYgDO1_jJ00pu_Ip) |
 | Repository GitHub | [Asparguz/PPLW_UAS_Kelompok7](https://github.com/Asparguz/PPLW_UAS_Kelompok7) |
 
 Laporan UAS memuat konsep sistem, pengguna dan RBAC, matriks akses, konsep CRUD, arsitektur, penjelasan kode utama, perancangan database, screenshot antarmuka serta kesimpulan.
